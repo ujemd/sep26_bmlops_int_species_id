@@ -25,14 +25,6 @@ Champion model v3: ten species, 3,299 photos (about 330 each, ~500 in the test s
 | Fast enough for interactive use | p95 latency of one prediction (CPU) | ≤ 300 ms | **55 ms** ✅ |
 | Keep the model fresh without manual work | retraining | weekly, or on drift / alert | ✅ automated |
 
----|---|---|---|
-| Answer most users without a human | review rate | ≤ 25% | **5.6%** ✅ |
-| Be right when answering alone | auto accuracy | ≥ 95% | **94.8%** ≈ |
-| Overall model quality | macro F1 (test set) | ≥ 0.85 | **0.929** ✅ |
-| Honest uncertainty | conformal coverage | ≥ 90% (alpha = 0.10) | **89.5%** ≈ (within sampling noise) |
-| Fast enough for interactive use | p95 latency of one prediction (CPU) | ≤ 300 ms | **81 ms** ✅ |
-| Keep the model fresh without manual work | retraining | weekly, or on drift / alert | ✅ automated |
-
 ---
 
 ## Architecture
